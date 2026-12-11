@@ -1,0 +1,6 @@
+remote_theme: Janky-Jingle-Crew/janky-jingle-crew.github.io
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
+
+title: "South Pole Levitator"
+description: "2025 Christmas Card by Janky Jingle Crew"
