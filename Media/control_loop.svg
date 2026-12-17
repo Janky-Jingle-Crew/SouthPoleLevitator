@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1430 710" width="1430" height="710" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e2a24"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #1e2a24; stroke-width: 3; }
+      .hl  { fill: #fdecec; stroke: #cc0000; stroke-width: 4; }
+      .dash { fill: #ffffff; stroke: #8a968f; stroke-width: 3; stroke-dasharray: 10 8; }
+      .wire { fill: none; stroke: #1e2a24; stroke-width: 3.5; marker-end: url(#arrow); }
+      .t  { font-size: 34px; font-weight: 700; fill: #1e2a24; text-anchor: middle; }
+      .s  { font-size: 25px; font-weight: 400; fill: #55625a; text-anchor: middle; }
+      .sg { font-size: 30px; font-weight: 700; fill: #1e2a24; }
+      .title { font-size: 40px; font-weight: 700; fill: #1e2a24; }
+      .note { font-size: 27px; fill: #55625a; }
+    </style>
+  </defs>
+
+  <rect width="1430" height="710" fill="#ffffff"/>
+  <text x="60" y="90" class="title">Position control loop</text>
+  <text x="60" y="135" class="note">Runs twice, independently: one loop for X, one for Y</text>
+
+  <g transform="translate(0,-110)">
+  <!-- Forward path (top row) -->
+  <rect x="60" y="300" width="230" height="130" rx="14" class="box"/>
+  <text x="175" y="358" class="t">Setpoint</text>
+  <text x="175" y="395" class="s">magnetic center</text>
+
+  <circle cx="380" cy="365" r="38" class="box"/>
+  <text x="380" y="377" class="t">Σ</text>
+  <text x="318" y="335" class="sg">+</text>
+  <text x="395" y="440" class="sg">−</text>
+
+  <rect x="475" y="300" width="250" height="130" rx="14" class="hl"/>
+  <text x="600" y="358" class="t">PD controller</text>
+  <text x="600" y="395" class="s">duty cycle out</text>
+
+  <rect x="790" y="300" width="250" height="130" rx="14" class="box"/>
+  <text x="915" y="358" class="t">Linearize</text>
+  <text x="915" y="395" class="s">fitted drive curve</text>
+
+  <rect x="1105" y="300" width="270" height="130" rx="14" class="box"/>
+  <text x="1240" y="358" class="t">Coil drivers</text>
+  <text x="1240" y="395" class="s">+ PCB coils</text>
+
+  <path d="M290 365 H336" class="wire"/>
+  <path d="M418 365 H469" class="wire"/>
+  <path d="M725 365 H784" class="wire"/>
+  <path d="M1040 365 H1099" class="wire"/>
+
+  <!-- Plant and feedback (bottom row) -->
+  <rect x="1105" y="620" width="270" height="130" rx="14" class="box"/>
+  <text x="1240" y="678" class="t">Levitating</text>
+  <text x="1240" y="718" class="t">magnet</text>
+
+  <rect x="660" y="620" width="300" height="130" rx="14" class="box"/>
+  <text x="810" y="678" class="t">Hall sensor</text>
+  <text x="810" y="715" class="s">field ≈ position</text>
+
+  <rect x="230" y="620" width="320" height="130" rx="14" class="box"/>
+  <text x="390" y="672" class="t">Subtract</text>
+  <text x="390" y="712" class="t">coil field</text>
+
+  <path d="M1240 430 V614" class="wire"/>
+  <text x="1260" y="535" class="note" text-anchor="start">field</text>
+  <path d="M1105 685 H966" class="wire"/>
+  <path d="M660 685 H556" class="wire"/>
+  <path d="M380 620 V409" class="wire"/>
+
+  <!-- drive feeds the coil-field model -->
+  <path d="M757 365 V560 H500 V614" class="wire" stroke-dasharray="9 7"/>
+  <circle cx="757" cy="365" r="6" fill="#1e2a24"/>
+  <text x="772" y="530" class="note" text-anchor="start">drive</text>
+  </g>
+</svg>

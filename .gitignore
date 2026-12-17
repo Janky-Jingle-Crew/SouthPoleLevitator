@@ -1,0 +1,8 @@
+# Local Claude Code notes
+CLAUDE.md
+
+# Video editing workspace (footage, renders, Shotcut projects)
+video/
+
+# Python venv for PCB/tools scripts
+.venv/
