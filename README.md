@@ -6,12 +6,7 @@ Janky Jingle Crew is back this Christmas as well! We are continuing with the the
 
 ## Sponsor
 
-<a href="https://www.nextpcb.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Media/nextpcb_logo_dark.svg">
-    <img src="./Media/nextpcb_logo.svg" alt="NextPCB" width="250px">
-  </picture>
-</a>
+<a href="https://www.nextpcb.com/"><img src="./Media/nextpcb_logo_tile.svg" alt="NextPCB" width="250px"/></a>
 
 This project is sponsored by [NextPCB](https://www.nextpcb.com/). NextPCB manufactured our NextPCB-branded version of the tree. Its design and production files are in [PCB/resonant_tree_nextpcb](./PCB/resonant_tree_nextpcb).
 
