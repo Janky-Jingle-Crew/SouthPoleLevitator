@@ -32,3 +32,13 @@ fp-info-cache
 
 # Gerbers
 quad_coils/gerbers
+
+# JLCPCB Fabrication Toolkit backups (old Gerber zips), before and after moving into jlcpcb/
+**/production/backups/
+**/production/jlcpcb/backups/
+
+# NextPCB KiCad plugin part cache (rebuilt by the plugin)
+**/database/project.db
+
+# Local helper scripts (NextPCB BOM generator, part cache, venv)
+tools/

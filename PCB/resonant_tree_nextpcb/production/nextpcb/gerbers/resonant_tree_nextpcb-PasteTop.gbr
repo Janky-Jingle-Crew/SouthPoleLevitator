@@ -1,0 +1,208 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.5*%
+%TF.CreationDate,2026-11-18T20:15:15+01:00*%
+%TF.ProjectId,resonant_tree_nextpcb,7265736f-6e61-46e7-945f-747265655f6e,rev?*%
+%TF.SameCoordinates,PX791ddc0PY7a50e54*%
+%TF.FileFunction,Paste,Top*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.5) date 2026-11-18 20:15:15*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+%AMOutline5P*
+0 Free polygon, 5 corners , with rotation*
+0 The origin of the aperture is its center*
+0 number of corners: always 5*
+0 $1 to $10 corner X, Y*
+0 $11 Rotation angle, in degrees counterclockwise*
+0 create outline with 5 corners*
+4,1,5,$1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$1,$2,$11*%
+%AMOutline6P*
+0 Free polygon, 6 corners , with rotation*
+0 The origin of the aperture is its center*
+0 number of corners: always 6*
+0 $1 to $12 corner X, Y*
+0 $13 Rotation angle, in degrees counterclockwise*
+0 create outline with 6 corners*
+4,1,6,$1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$1,$2,$13*%
+%AMOutline7P*
+0 Free polygon, 7 corners , with rotation*
+0 The origin of the aperture is its center*
+0 number of corners: always 7*
+0 $1 to $14 corner X, Y*
+0 $15 Rotation angle, in degrees counterclockwise*
+0 create outline with 7 corners*
+4,1,7,$1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$1,$2,$15*%
+%AMOutline8P*
+0 Free polygon, 8 corners , with rotation*
+0 The origin of the aperture is its center*
+0 number of corners: always 8*
+0 $1 to $16 corner X, Y*
+0 $17 Rotation angle, in degrees counterclockwise*
+0 create outline with 8 corners*
+4,1,8,$1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$1,$2,$17*%
+G04 Aperture macros list end*
+%ADD10RoundRect,0.200000X-0.200000X-0.275000X0.200000X-0.275000X0.200000X0.275000X-0.200000X0.275000X0*%
+%ADD11RoundRect,0.218750X0.256250X-0.218750X0.256250X0.218750X-0.256250X0.218750X-0.256250X-0.218750X0*%
+%ADD12RoundRect,0.190000X0.685000X-0.285000X0.685000X0.285000X-0.685000X0.285000X-0.685000X-0.285000X0*%
+%ADD13RoundRect,0.200000X-0.275000X0.200000X-0.275000X-0.200000X0.275000X-0.200000X0.275000X0.200000X0*%
+%ADD14RoundRect,0.250000X0.650000X-0.325000X0.650000X0.325000X-0.650000X0.325000X-0.650000X-0.325000X0*%
+%ADD15RoundRect,0.250000X-0.300000X-0.300000X0.300000X-0.300000X0.300000X0.300000X-0.300000X0.300000X0*%
+%ADD16RoundRect,0.243750X0.456250X-0.243750X0.456250X0.243750X-0.456250X0.243750X-0.456250X-0.243750X0*%
+%ADD17Outline6P,-0.700000X0.700000X0.700000X0.700000X0.700000X-0.420000X0.420000X-0.700000X-0.420000X-0.700000X-0.700000X-0.420000X0.000000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,R6*%
+X1200000Y61657620D03*
+X2850000Y61657620D03*
+%TD*%
+D11*
+%TO.C,D3*%
+X12825000Y24707620D03*
+X12825000Y26282620D03*
+%TD*%
+D12*
+%TO.C,D4*%
+X5334000Y42659620D03*
+X5334000Y45759620D03*
+%TD*%
+D13*
+%TO.C,R4*%
+X9350000Y20320120D03*
+X9350000Y18670120D03*
+%TD*%
+%TO.C,R5*%
+X23325000Y9270120D03*
+X23325000Y7620120D03*
+%TD*%
+%TO.C,R2*%
+X2300000Y51907620D03*
+X2300000Y50257620D03*
+%TD*%
+D14*
+%TO.C,C11*%
+X6850000Y52007620D03*
+X6850000Y54957620D03*
+%TD*%
+D15*
+%TO.C,D5*%
+X16500000Y3082620D03*
+X19300000Y3082620D03*
+%TD*%
+D16*
+%TO.C,D7*%
+X2300000Y46820120D03*
+X2300000Y48695120D03*
+%TD*%
+D14*
+%TO.C,C12*%
+X3550000Y64807620D03*
+X3550000Y67757620D03*
+%TD*%
+D12*
+%TO.C,D17*%
+X2050000Y57007620D03*
+X2050000Y60107620D03*
+%TD*%
+D13*
+%TO.C,R8*%
+X17575000Y21270120D03*
+X17575000Y19620120D03*
+%TD*%
+%TO.C,R1*%
+X1500000Y71132620D03*
+X1500000Y69482620D03*
+%TD*%
+%TO.C,R10*%
+X4150000Y24922620D03*
+X4150000Y23272620D03*
+%TD*%
+D16*
+%TO.C,D10*%
+X9400000Y15245120D03*
+X9400000Y17120120D03*
+%TD*%
+D14*
+%TO.C,C10*%
+X2500000Y39932620D03*
+X2500000Y42882620D03*
+%TD*%
+D13*
+%TO.C,R7*%
+X8825000Y38474921D03*
+X8825000Y36824921D03*
+%TD*%
+D11*
+%TO.C,D1*%
+X1500000Y66445120D03*
+X1500000Y68020120D03*
+%TD*%
+D13*
+%TO.C,R9*%
+X5300000Y48907620D03*
+X5300000Y47257620D03*
+%TD*%
+D14*
+%TO.C,C6*%
+X3800000Y12532620D03*
+X3800000Y15482620D03*
+%TD*%
+D13*
+%TO.C,R3*%
+X12825000Y29393620D03*
+X12825000Y27743620D03*
+%TD*%
+D12*
+%TO.C,D18*%
+X17575000Y14945120D03*
+X17575000Y18045120D03*
+%TD*%
+D14*
+%TO.C,C7*%
+X9150000Y24032620D03*
+X9150000Y26982620D03*
+%TD*%
+D17*
+%TO.C,J3*%
+X31075000Y732620D03*
+%TD*%
+D11*
+%TO.C,D15*%
+X24225000Y4632620D03*
+X24225000Y6207620D03*
+%TD*%
+D14*
+%TO.C,C1*%
+X21600000Y3082620D03*
+X21600000Y6032620D03*
+%TD*%
+D12*
+%TO.C,D2*%
+X4200000Y18672620D03*
+X4200000Y21772620D03*
+%TD*%
+D11*
+%TO.C,D14*%
+X8825000Y33832620D03*
+X8825000Y35407620D03*
+%TD*%
+M02*

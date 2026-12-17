@@ -1,0 +1,19 @@
+Designator*,Quantity*,Manufacturer Part Number*,Manufacturer,Package/Footprint,Description,Procurement Type,Customer Note
+"C1,C2,C3,C8,C22",5,CL31A106KBHNNNE,Samsung Electro-Mechanics,1206,10uF 50V X5R ±10% MLCC,,"10uF 1206 X5R 50V, alternatives accepted"
+"C4,C5,C6,C7",4,MA10V470M6X8,JIERR,D6.3xL7.7mm,470uF 10V ±20% aluminium polymer capacitor,,"470uF 10V polymer aluminium capacitor, 6.3x7.7mm, alternatives accepted but height MUST be maximum 8mm"
+"C9,C10,C11,C12,C14,C15,C16,C17,C18,C19,C20,C21",12,CL05B104KB54PNC,Samsung Electro-Mechanics,0402,100nF 50V X7R ±10% MLCC,,"100nF 0402 X7R 50V, alternatives accepted"
+C13,1,1206B475K500NT,FH,1206,4.7uF 50V X7R ±10% MLCC,,"4.7uF 1206 X7R 50V, alternatives accepted"
+D1,1,P6SMB6.8CA/TR13,Brightking,SMB (DO-214AA),"Bidirectional TVS diode, 5.8V standoff, 600W",,"USB TVS, alternatives accepted"
+D2,1,KT-0805Y,Hubei KENTO Elec,0805,Yellow LED,,"0805 yellow LED, alternatives accepted"
+D4,1,KT-0805G,Hubei KENTO Elec,0805,Green LED,,"0805 green LED, alternatives accepted"
+"H1,H2,H3,H4,H5,H6,H7,H8",8,SMTSO20100CTJ,Sinhoo,SMT standoff,"M2 surface-mount standoff, 10mm, tin-plated copper",,Alternatives accepted but MUST be brass (non-magnetic)
+"H12,H13,H14,H15",4,SMTSO3040CTJ,Sinhoo,SMT standoff,"M3 surface-mount standoff, 4mm, tin-plated copper",,Alternatives accepted but MUST be brass (non-magnetic)
+J1,1,TYPE-C-31-M-12,Korean Hroparts Elec,SMD,"USB Type-C receptacle, 16 pin, right angle",,
+"R1,R7",2,0402WGF3301TCE,UNI-ROYAL,0402,3.3k 1% 62.5mW thick-film resistor,,"3.3k 0402, alternatives accepted"
+"R2,R3",2,0603WAF5101T5E,UNI-ROYAL,0603,5.1k 1% 100mW thick-film resistor,,"5.1k 0603, alternatives accepted"
+"R4,R5,R6",3,0402WGF2201TCE,UNI-ROYAL,0402,2.2k 1% 62.5mW thick-film resistor,,"2.2k 0402, alternatives accepted"
+U1,1,XC6206P332MR-G,TOREX,SOT-23-3,3.3V 200mA LDO regulator,,Alternatives accepted but must be > 200mA and dropout below 700mV
+U2,1,TPS2069CDBVR,TI,SOT-23-5,1.5A high-side power switch,,
+"U3,U4,U7,U8",4,DRV8837DSGR,TI,WSON-8-EP (2x2),Low-voltage H-bridge motor driver,,
+U6,1,TMAG5273A1QDBVR,TI,SOT-23-6,Linear 3D Hall-effect sensor,,
+U9,1,STM32G030K6T6,ST,LQFP-32 (7x7),"Arm Cortex-M0+ MCU, 32KB flash",,

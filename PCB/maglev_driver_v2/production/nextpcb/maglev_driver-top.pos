@@ -1,0 +1,59 @@
+### Footprint positions - created on 2026-12-17T22:49:01 ###
+### Printed by KiCad version 10.0.5
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val             Package                                   PosX       PosY       Rot  Side
+C1        10u             C_1206_3216Metric                     -12.6600    30.6300  180.0000  top
+C2        10u             C_1206_3216Metric                      10.4600    31.5900   90.0000  top
+C3        10u             C_1206_3216Metric                      -4.7100    27.6100  -90.0000  top
+C4        470u            C_Elec_6.3x7.7                        -30.1600    16.9100  180.0000  top
+C5        470u            C_Elec_6.3x7.7                         -6.4000    17.5500  -90.0000  top
+C6        470u            C_Elec_6.3x7.7                        -27.0634    25.3334  135.0000  top
+C7        470u            C_Elec_6.3x7.7                        -19.2800    30.7400   90.0000  top
+C8        10u             C_1206_3216Metric                       5.8200    32.7000    0.0000  top
+C9        100n            C_0402_1005Metric                      15.6600     1.3100   90.0000  top
+C10       100n            C_0402_1005Metric                      15.6600    -1.2400   90.0000  top
+C11       100n            C_0402_1005Metric                     -15.5800    -1.2800  -90.0000  top
+C12       100n            C_0402_1005Metric                     -15.5800     1.1600  -90.0000  top
+C13       4.7u            C_1206_3216Metric                      21.2750     8.1750  -90.0000  top
+C14       100n            C_0402_1005Metric                      23.3250    10.8000   90.0000  top
+C15       100n            C_0402_1005Metric                       2.3900    -0.6100   45.0000  top
+C16       100n            C_0402_1005Metric                       2.6100    -2.3300  -135.0000  top
+C17       100n            C_0402_1005Metric                       1.3075    19.6175    0.0000  top
+C18       100n            C_0402_1005Metric                      -1.2425    19.6175    0.0000  top
+C19       100n            C_0402_1005Metric                       1.3700   -15.8675    0.0000  top
+C20       100n            C_0402_1005Metric                      -1.3800   -15.8675    0.0000  top
+C21       100n            C_0402_1005Metric                      23.4000     7.1800   90.0000  top
+C22       10u             C_1206_3216Metric                      13.2607    31.5850   90.0000  top
+D1        P6SMB6.8CA      D_SMB                                  -9.4425    34.7600  180.0000  top
+D2        3V3_ON          LED_0805_2012Metric                    38.4200     5.6500   90.0000  top
+D4        STATUS          LED_0805_2012Metric                    38.5400    -5.6500  -90.0000  top
+H1        XP+             SMTSO20                                 7.4277    -0.0759   45.0000  top
+H2        XN+             SMTSO20                                -7.4277     0.0759   45.0000  top
+H3        XP-             SMTSO20                                27.9277    -0.0758   45.0000  top
+H4        XN-             SMTSO20                               -27.9277     0.0758   45.0000  top
+H5        YP+             SMTSO20                                 0.0759     7.4277   45.0000  top
+H6        YN+             SMTSO20                                -0.0759    -7.4277   45.0000  top
+H7        YP-             SMTSO20                                 0.0758    27.9277   45.0000  top
+H8        YN-             SMTSO20                                -0.0758   -27.9277   45.0000  top
+H12       M3              SMTSO30                                17.6780   -17.6780    0.0000  top
+H13       M3              SMTSO30                                17.6780    17.6780    0.0000  top
+H14       M3              SMTSO30                               -17.6780    17.6780    0.0000  top
+H15       M3              SMTSO30                               -17.6780   -17.6780    0.0000  top
+J1        TYPE-C-31-M-12  USB_C_Receptacle_HRO_TYPE-C-31-M-12     0.0000    39.5343  180.0000  top
+R1        3.3k            R_0402_1005Metric                      38.4200     7.9500    0.0000  top
+R2        5.1k            R_0603_1608Metric                       6.3200    40.0843  -90.0000  top
+R3        5.1k            R_0603_1608Metric                      -6.4300    40.0843  -90.0000  top
+R4        2.2k            R_0402_1005Metric                       2.5500     1.5250  135.0000  top
+R5        2.2k            R_0402_1005Metric                      -1.9500     2.1000  -135.0000  top
+R6        2.2k            R_0402_1005Metric                       0.9250    -2.1250   45.0000  top
+R7        3.3k            R_0402_1005Metric                      38.5400    -7.9100    0.0000  top
+U1        XC6206P332MR-G  SOT-23-3                                6.4100    29.3875  180.0000  top
+U2        TPS2069CDBV     SOT-23-5                               -7.9800    30.2475  180.0000  top
+U3        DRV8837         WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm    17.6600     0.0100   90.0000  top
+U4        DRV8837         WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm   -17.6800     0.0200  -90.0000  top
+U6        TMAG5273        SOT-23-6                               -0.1273     0.3677   45.0000  top
+U7        DRV8837         WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm     0.0000    17.7000    0.0000  top
+U8        DRV8837         WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm     0.0200   -17.7675    0.0000  top
+U9        STM32G030K6T6   LQFP-32_7x7mm_P0.8mm                   29.2000     9.9000    0.0000  top
+## End

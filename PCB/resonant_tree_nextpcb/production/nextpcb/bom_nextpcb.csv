@@ -1,0 +1,13 @@
+Designator*,Quantity*,Manufacturer Part Number*,Manufacturer,Package/Footprint,Description,Procurement Type,Customer Note
+C1,1,GRM31M5C1H473JA01L,muRata,1206,47nF 50V C0G ±5% MLCC,,
+"C6,C7,C10,C11,C12",5,CL31A106KBHNNNE,Samsung Electro-Mechanics,1206,10uF 50V X5R ±10% MLCC,,"10uF 1206 X5R 50V, alternatives accepted"
+"D1,D3",2,KT-0603R,Hubei KENTO Elec,0603,Red LED,,
+"D2,D4",2,LTST-C230KRKT,LITEON,1206 reverse mount,"Red LED, reverse mount",,"Reverse-mount LED, placed over the board cutout so it shines through to the other side"
+D5,1,RB161MM-20TR,ROHM,SOD-123F,Schottky diode 20V 1A,,
+"D7,D10",2,KT-0805G,Hubei KENTO Elec,0805,Green LED,,"0805 green LED, alternatives accepted"
+"D14,D15",2,KT-0603B,Hubei KENTO Elec,0603,Blue LED,,
+"D17,D18",2,LTST-C230KSKT,LITEON,1206 reverse mount,"Yellow LED, reverse mount",,"Reverse-mount LED, placed over the board cutout so it shines through to the other side"
+"R1,R3",2,0603WAF1501T5E,UNI-ROYAL,0603,1.5k 1% 100mW thick-film resistor,,
+"R2,R4",2,0603WAF4701T5E,UNI-ROYAL,0603,4.7k 1% 100mW thick-film resistor,,
+"R5,R7",2,0603WAF3000T5E,UNI-ROYAL,0603,300R 1% 100mW thick-film resistor,,
+"R6,R8,R9,R10",4,0603WAF1001T5E,UNI-ROYAL,0603,1k 1% 100mW thick-film resistor,,
